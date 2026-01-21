@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendario Laboral</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="year-total">
+    Total anual: <span id="yearTotal">$0.00</span>
+</header>
+
+<div id="yearView" class="year-view"></div>
+
+<div id="monthView" class="month-view hidden">
+    <button id="backBtn">← Volver</button>
+    <h2 id="monthTitle"></h2>
+
+    <div class="weekdays">
+        <div>Lun</div><div>Mar</div><div>Mié</div><div>Jue</div><div>Vie</div>
+    </div>
+
+    <div id="daysContainer" class="days"></div>
+    <div id="monthTotal" class="month-total"></div>
+</div>
+
+<script src="cd.js"></script>
+</body>
+</html>
